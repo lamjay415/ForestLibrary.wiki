@@ -7,7 +7,7 @@
    * Users will be able to see other trees 
 ### 3. Search a book
    * Logged in users will be able to search a book by book name 
-### 4. Add/Edit/Delete 
+### 4. Add/Edit/Delete Leaf
    * Logged in users will be able to add the book their book tree
    * Each added book will be a leaf on user's book tree
    * Logged in users will be able to edit or delete book
