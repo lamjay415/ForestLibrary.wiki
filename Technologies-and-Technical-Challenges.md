@@ -11,4 +11,4 @@ Technologies and Technical Challenges
 ## Node JS
 + Javascript runtime environment. Node allows us to run Javascript code outside of the browser to build network apps.
 # Technical Challenges
-1. 
+## 1. Tree generation
