@@ -1,9 +1,9 @@
 Technologies and Technical Challenges
 
-++ Mongodb 
+++Mongodb 
   
-++ Express
+++Express
   
-++ React
+++React
   Document based database where data is stored in JSON-like objects with key-value pairs. 
-++ Node
+++Node
