@@ -1,4 +1,3 @@
-Functionality and MVP
 
 ### 1. New account creation, login, logout
    * Users will be able to sign up, log in, log out
