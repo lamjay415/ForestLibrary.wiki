@@ -6,6 +6,6 @@
 
 * [Backend routes]()  
 * [Frontend routes]()  
-* [MVP List](https://github.com/lamjay415/ForestLibrary/wiki/mvp-list)  
+* [MVP List](https://github.com/lamjay415/ForestLibrary/wiki/Functionality-and-MVP)  
 * [Sample state]()  
 * [Schema]()
