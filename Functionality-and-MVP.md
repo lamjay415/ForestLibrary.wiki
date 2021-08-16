@@ -2,7 +2,7 @@
 ### 1. New account creation, login, logout
    * Users will be able to sign up, log in, log out
    * Users will not be able to use certain features without logged in (adding book and see other trees)
-### 2. Home and Profile  
+### 2. Home  
    * Users will be able to see other trees 
 ### 3. Having a tree
    * Users will have their own  book tree immediately after they sign up.(Since there will be no added book yet, that tree will be leafless)
