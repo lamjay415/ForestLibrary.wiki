@@ -4,8 +4,8 @@
    * Users will not be able to use certain features without logged in (adding book and see other trees)
 ### 2. Home  
    * Users will be able to see other trees 
-### 3. Having a tree
-   * Users will have their own  book tree immediately after they sign up.(Since there will be no added book yet, that tree will be leafless)
+### 3. My Tree
+   * Users will have their own  book tree immediately after they sign up. (Since there will be no added book yet, that tree will be leafless)
 ### 4. Search a book
    * Logged in users will be able to search a book by book name 
 ### 5. Add/Edit/Delete Leaf
